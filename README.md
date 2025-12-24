@@ -29,6 +29,7 @@ This project performs basic arithmetic operations and is designed to strengthen 
 ---
 
 ## ▶️ Example Output
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2075c593-51fa-4ca7-bea7-167c9fe862c3" />
 
 
 ---
